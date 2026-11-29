@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 05 - ayx
   type: vless
   server: ws.dhafhdtjdti.site
@@ -84,18 +84,38 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇸🇪 SE 08 - ayx
-  type: vless
-  server: 5.178.109.174
-  port: 14430
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
+  servername: ''
+- name: 🇸🇪 SE 09 - ayx
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 10 - ayx
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,6 +129,8 @@ proxy-groups:
   - 🇸🇪 SE 06 - ayx
   - 🇸🇪 SE 07 - ayx
   - 🇸🇪 SE 08 - ayx
+  - 🇸🇪 SE 09 - ayx
+  - 🇸🇪 SE 10 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -122,5 +144,7 @@ proxy-groups:
   - 🇸🇪 SE 06 - ayx
   - 🇸🇪 SE 07 - ayx
   - 🇸🇪 SE 08 - ayx
+  - 🇸🇪 SE 09 - ayx
+  - 🇸🇪 SE 10 - ayx
 rules:
 - MATCH,PROXIES
