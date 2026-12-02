@@ -4,31 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇾 CY 01 - ayx
+- name: 🇹🇼 中国台湾 (Taiwan) 01 - ayx
   type: vless
-  server: 104.20.50.208
-  port: 443
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: weikeduo.dpdns.org
   network: ws
   ws-opts:
-    path: /pyip=ProxyIP.FR.CMLiussss.net
+    path: /adac6223
     headers:
-      Host: weikeduo.dpdns.org
+      Host: 156.245.236.104
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇾 CY 01 - ayx
+  - 🇹🇼 中国台湾 (Taiwan) 01 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇾 CY 01 - ayx
+  - 🇹🇼 中国台湾 (Taiwan) 01 - ayx
 rules:
 - MATCH,PROXIES
