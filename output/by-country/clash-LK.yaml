@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - ayx
   type: vless
-  server: 104.17.21.111
+  server: 8.6.112.4
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -19,7 +19,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 02 - ayx
   type: vless
-  server: 104.26.13.31
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -32,7 +32,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 03 - ayx
   type: vless
-  server: 8.6.112.86
+  server: 104.20.5.134
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -45,7 +45,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 04 - ayx
   type: vless
-  server: 172.64.150.28
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -58,7 +58,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 05 - ayx
   type: vless
-  server: 172.64.146.66
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -71,7 +71,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 06 - ayx
   type: vless
-  server: 8.6.112.86
+  server: 172.64.146.66
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -84,7 +84,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 07 - ayx
   type: vless
-  server: 172.64.146.66
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -97,7 +97,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 08 - ayx
   type: vless
-  server: 104.19.229.21
+  server: 104.18.32.47
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -110,7 +110,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 09 - ayx
   type: vless
-  server: 104.16.80.73
+  server: 104.16.6.70
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -123,7 +123,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 10 - ayx
   type: vless
-  server: 104.18.37.228
+  server: 185.193.30.94
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -136,226 +136,18 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 11 - ayx
   type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
+    path: /
     headers:
-      Host: lk-free.crazyhearthacker.store
+      Host: free.nadun.store
 - name: 🇱🇰 LK 12 - ayx
-  type: vless
-  server: 8.6.112.4
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 13 - ayx
-  type: vless
-  server: 172.64.150.28
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 14 - ayx
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 15 - ayx
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 16 - ayx
-  type: vless
-  server: 104.24.197.20
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 17 - ayx
-  type: vless
-  server: 104.20.6.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 18 - ayx
-  type: vless
-  server: 104.16.6.70
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 19 - ayx
-  type: vless
-  server: 104.18.41.190
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 20 - ayx
-  type: vless
-  server: 104.20.6.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 21 - ayx
-  type: vless
-  server: 104.26.13.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 22 - ayx
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 23 - ayx
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 24 - ayx
-  type: vless
-  server: 104.20.5.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 25 - ayx
-  type: vless
-  server: 170.114.46.6
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
-    headers:
-      Host: lk-free.crazyhearthacker.store
-- name: 🇱🇰 LK 26 - ayx
-  type: vless
-  server: 104.24.197.20
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 27 - ayx
-  type: vless
-  server: 172.64.146.66
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 28 - ayx
   type: vless
   server: 104.26.13.31
   port: 8080
@@ -368,7 +160,46 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 29 - ayx
+- name: 🇱🇰 LK 13 - ayx
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 14 - ayx
+  type: vless
+  server: 170.114.45.239
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 15 - ayx
+  type: vless
+  server: 170.114.45.239
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 16 - ayx
   type: vless
   server: 104.18.30.133
   port: 8080
@@ -381,9 +212,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 30 - ayx
+- name: 🇱🇰 LK 17 - ayx
   type: vless
-  server: 104.18.37.228
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -394,98 +225,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 31 - ayx
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 32 - ayx
-  type: vless
-  server: 104.26.13.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 33 - ayx
-  type: vless
-  server: 172.64.154.211
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 34 - ayx
-  type: vless
-  server: 104.16.149.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 35 - ayx
-  type: vless
-  server: 188.114.98.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 36 - ayx
-  type: vless
-  server: support.zoom.us
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 37 - ayx
-  type: vless
-  server: 188.114.98.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 38 - ayx
+- name: 🇱🇰 LK 18 - ayx
   type: vless
   server: support.zoom.us
   port: 80
@@ -498,9 +238,9 @@ proxies:
     path: /@Mr_crazy_Heart_Hacker
     headers:
       Host: lk-free.crazyhearthacker.store
-- name: 🇱🇰 LK 39 - ayx
+- name: 🇱🇰 LK 19 - ayx
   type: vless
-  server: 104.20.5.134
+  server: 104.18.33.45
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -511,7 +251,59 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 40 - ayx
+- name: 🇱🇰 LK 20 - ayx
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 21 - ayx
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 22 - ayx
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 23 - ayx
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 24 - ayx
   type: vless
   server: 170.114.45.6
   port: 8080
@@ -524,9 +316,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 41 - ayx
+- name: 🇱🇰 LK 25 - ayx
   type: vless
-  server: 188.114.99.0
+  server: 172.64.146.66
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -537,7 +329,20 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 42 - ayx
+- name: 🇱🇰 LK 26 - ayx
+  type: vless
+  server: 170.114.46.6
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- name: 🇱🇰 LK 27 - ayx
   type: vless
   server: 188.114.98.0
   port: 8080
@@ -550,7 +355,98 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 43 - ayx
+- name: 🇱🇰 LK 28 - ayx
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 29 - ayx
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 30 - ayx
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 31 - ayx
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 32 - ayx
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 33 - ayx
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 34 - ayx
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 35 - ayx
   type: vless
   server: 188.114.99.0
   port: 8080
@@ -563,9 +459,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 44 - ayx
+- name: 🇱🇰 LK 36 - ayx
   type: vless
-  server: 104.16.149.244
+  server: 104.26.13.54
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -576,9 +472,113 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 45 - ayx
+- name: 🇱🇰 LK 37 - ayx
+  type: vless
+  server: 104.20.5.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 38 - ayx
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 39 - ayx
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 40 - ayx
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 41 - ayx
+  type: vless
+  server: 104.24.197.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 42 - ayx
+  type: vless
+  server: 104.20.5.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 43 - ayx
+  type: vless
+  server: 172.64.150.28
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 44 - ayx
   type: vless
   server: 170.114.45.6
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- name: 🇱🇰 LK 45 - ayx
+  type: vless
+  server: 104.18.32.47
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -591,7 +591,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 46 - ayx
   type: vless
-  server: 170.114.45.6
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -604,7 +604,371 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 47 - ayx
   type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 48 - ayx
+  type: vless
   server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 49 - ayx
+  type: vless
+  server: 104.18.21.69
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 50 - ayx
+  type: vless
+  server: 104.17.21.111
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 51 - ayx
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 52 - ayx
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 53 - ayx
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 54 - ayx
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 55 - ayx
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 56 - ayx
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 57 - ayx
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 58 - ayx
+  type: vless
+  server: 104.20.5.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 59 - ayx
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 60 - ayx
+  type: vless
+  server: 104.16.80.73
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 61 - ayx
+  type: vless
+  server: 172.64.150.28
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 62 - ayx
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 63 - ayx
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 64 - ayx
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 65 - ayx
+  type: vless
+  server: 104.18.41.190
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 66 - ayx
+  type: vless
+  server: 104.16.149.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 67 - ayx
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 68 - ayx
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- name: 🇱🇰 LK 69 - ayx
+  type: vless
+  server: 104.16.6.70
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 70 - ayx
+  type: vless
+  server: 104.26.12.31
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 71 - ayx
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 72 - ayx
+  type: vless
+  server: 172.64.155.209
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 73 - ayx
+  type: vless
+  server: 104.16.149.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 74 - ayx
+  type: vless
+  server: 172.64.155.209
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 75 - ayx
+  type: vless
+  server: 104.18.41.190
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -667,6 +1031,34 @@ proxy-groups:
   - 🇱🇰 LK 45 - ayx
   - 🇱🇰 LK 46 - ayx
   - 🇱🇰 LK 47 - ayx
+  - 🇱🇰 LK 48 - ayx
+  - 🇱🇰 LK 49 - ayx
+  - 🇱🇰 LK 50 - ayx
+  - 🇱🇰 LK 51 - ayx
+  - 🇱🇰 LK 52 - ayx
+  - 🇱🇰 LK 53 - ayx
+  - 🇱🇰 LK 54 - ayx
+  - 🇱🇰 LK 55 - ayx
+  - 🇱🇰 LK 56 - ayx
+  - 🇱🇰 LK 57 - ayx
+  - 🇱🇰 LK 58 - ayx
+  - 🇱🇰 LK 59 - ayx
+  - 🇱🇰 LK 60 - ayx
+  - 🇱🇰 LK 61 - ayx
+  - 🇱🇰 LK 62 - ayx
+  - 🇱🇰 LK 63 - ayx
+  - 🇱🇰 LK 64 - ayx
+  - 🇱🇰 LK 65 - ayx
+  - 🇱🇰 LK 66 - ayx
+  - 🇱🇰 LK 67 - ayx
+  - 🇱🇰 LK 68 - ayx
+  - 🇱🇰 LK 69 - ayx
+  - 🇱🇰 LK 70 - ayx
+  - 🇱🇰 LK 71 - ayx
+  - 🇱🇰 LK 72 - ayx
+  - 🇱🇰 LK 73 - ayx
+  - 🇱🇰 LK 74 - ayx
+  - 🇱🇰 LK 75 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -719,5 +1111,33 @@ proxy-groups:
   - 🇱🇰 LK 45 - ayx
   - 🇱🇰 LK 46 - ayx
   - 🇱🇰 LK 47 - ayx
+  - 🇱🇰 LK 48 - ayx
+  - 🇱🇰 LK 49 - ayx
+  - 🇱🇰 LK 50 - ayx
+  - 🇱🇰 LK 51 - ayx
+  - 🇱🇰 LK 52 - ayx
+  - 🇱🇰 LK 53 - ayx
+  - 🇱🇰 LK 54 - ayx
+  - 🇱🇰 LK 55 - ayx
+  - 🇱🇰 LK 56 - ayx
+  - 🇱🇰 LK 57 - ayx
+  - 🇱🇰 LK 58 - ayx
+  - 🇱🇰 LK 59 - ayx
+  - 🇱🇰 LK 60 - ayx
+  - 🇱🇰 LK 61 - ayx
+  - 🇱🇰 LK 62 - ayx
+  - 🇱🇰 LK 63 - ayx
+  - 🇱🇰 LK 64 - ayx
+  - 🇱🇰 LK 65 - ayx
+  - 🇱🇰 LK 66 - ayx
+  - 🇱🇰 LK 67 - ayx
+  - 🇱🇰 LK 68 - ayx
+  - 🇱🇰 LK 69 - ayx
+  - 🇱🇰 LK 70 - ayx
+  - 🇱🇰 LK 71 - ayx
+  - 🇱🇰 LK 72 - ayx
+  - 🇱🇰 LK 73 - ayx
+  - 🇱🇰 LK 74 - ayx
+  - 🇱🇰 LK 75 - ayx
 rules:
 - MATCH,PROXIES
