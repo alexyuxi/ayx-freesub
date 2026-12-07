@@ -6,59 +6,33 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - ayx
   type: vless
-  server: data.plumstatic.com
+  server: 104.27.124.133
   port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: data.plumstatic.com
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
   network: ws
   ws-opts:
-    path: /ws
+    path: /api/ws
     headers:
-      Host: data.plumstatic.com
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
 - name: 🌐 其他地区 (Other) 02 - ayx
   type: vless
-  server: 104.18.32.47
+  server: 172.67.145.14
   port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /api/ws
     headers:
-      Host: sinavm2.soft10.ir
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
 - name: 🌐 其他地区 (Other) 03 - ayx
-  type: vless
-  server: 104.20.6.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 04 - ayx
-  type: vless
-  server: 104.16.6.70
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 05 - ayx
   type: vless
   server: 172.67.203.93
   port: 443
@@ -72,21 +46,34 @@ proxies:
     path: /
     headers:
       Host: gemini.mrparazit.dev
-- name: 🌐 其他地区 (Other) 06 - ayx
+- name: 🌐 其他地区 (Other) 04 - ayx
   type: vless
-  server: 172.64.155.209
+  server: 104.27.110.37
   port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /api/ws
     headers:
-      Host: sinavm2.soft10.ir
-- name: 🌐 其他地区 (Other) 07 - ayx
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: 🌐 其他地区 (Other) 05 - ayx
+  type: vless
+  server: 104.17.21.111
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 06 - ayx
   type: vless
   server: 104.21.52.198
   port: 443
@@ -100,9 +87,37 @@ proxies:
     path: /
     headers:
       Host: gemini.mrparazit.dev
+- name: 🌐 其他地区 (Other) 07 - ayx
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 08 - ayx
   type: vless
-  server: 172.64.150.28
+  server: 104.21.73.135
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: 🌐 其他地区 (Other) 09 - ayx
+  type: vless
+  server: 104.18.21.69
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -113,6 +128,62 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 10 - ayx
+  type: vless
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/103.101.153.32:443
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 11 - ayx
+  type: vless
+  server: 104.21.14.232
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 12 - ayx
+  type: vless
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 13 - ayx
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -126,6 +197,11 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - ayx
   - 🌐 其他地区 (Other) 07 - ayx
   - 🌐 其他地区 (Other) 08 - ayx
+  - 🌐 其他地区 (Other) 09 - ayx
+  - 🌐 其他地区 (Other) 10 - ayx
+  - 🌐 其他地区 (Other) 11 - ayx
+  - 🌐 其他地区 (Other) 12 - ayx
+  - 🌐 其他地区 (Other) 13 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -139,5 +215,10 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - ayx
   - 🌐 其他地区 (Other) 07 - ayx
   - 🌐 其他地区 (Other) 08 - ayx
+  - 🌐 其他地区 (Other) 09 - ayx
+  - 🌐 其他地区 (Other) 10 - ayx
+  - 🌐 其他地区 (Other) 11 - ayx
+  - 🌐 其他地区 (Other) 12 - ayx
+  - 🌐 其他地区 (Other) 13 - ayx
 rules:
 - MATCH,PROXIES
