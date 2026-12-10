@@ -6,19 +6,91 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - ayx
   type: vless
-  server: oracle.585456.xyz
-  port: 443
-  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: oracle.585456.xyz
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /oracle-ws
+    path: /
     headers:
-      Host: oracle.585456.xyz
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 02 - ayx
+  type: vmess
+  server: 104.21.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 03 - ayx
+  type: vless
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 04 - ayx
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 05 - ayx
+  type: vless
+  server: 104.21.76.177
+  port: 443
+  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: crazy.nursatkurylys.kz
+  network: ws
+  ws-opts:
+    path: /api/v4/f9853951e81cad0a
+    headers:
+      Host: crazy.nursatkurylys.kz
+- name: 🌐 其他地区 (Other) 06 - ayx
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 07 - ayx
   type: vless
   server: 104.16.10.72
   port: 443
@@ -32,9 +104,23 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - ayx
+- name: 🌐 其他地区 (Other) 08 - ayx
   type: vless
-  server: 104.16.10.56
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 09 - ayx
+  type: vless
+  server: 104.16.111.202
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -46,6 +132,48 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 10 - ayx
+  type: vless
+  server: 162.159.254.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 11 - ayx
+  type: vless
+  server: crazy.nursatkurylys.kz
+  port: 443
+  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: crazy.nursatkurylys.kz
+  network: ws
+  ws-opts:
+    path: /api/v4/f9853951e81cad0a
+    headers:
+      Host: crazy.nursatkurylys.kz
+- name: 🌐 其他地区 (Other) 12 - ayx
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +182,15 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - ayx
   - 🌐 其他地区 (Other) 02 - ayx
   - 🌐 其他地区 (Other) 03 - ayx
+  - 🌐 其他地区 (Other) 04 - ayx
+  - 🌐 其他地区 (Other) 05 - ayx
+  - 🌐 其他地区 (Other) 06 - ayx
+  - 🌐 其他地区 (Other) 07 - ayx
+  - 🌐 其他地区 (Other) 08 - ayx
+  - 🌐 其他地区 (Other) 09 - ayx
+  - 🌐 其他地区 (Other) 10 - ayx
+  - 🌐 其他地区 (Other) 11 - ayx
+  - 🌐 其他地区 (Other) 12 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +199,14 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - ayx
   - 🌐 其他地区 (Other) 02 - ayx
   - 🌐 其他地区 (Other) 03 - ayx
+  - 🌐 其他地区 (Other) 04 - ayx
+  - 🌐 其他地区 (Other) 05 - ayx
+  - 🌐 其他地区 (Other) 06 - ayx
+  - 🌐 其他地区 (Other) 07 - ayx
+  - 🌐 其他地区 (Other) 08 - ayx
+  - 🌐 其他地区 (Other) 09 - ayx
+  - 🌐 其他地区 (Other) 10 - ayx
+  - 🌐 其他地区 (Other) 11 - ayx
+  - 🌐 其他地区 (Other) 12 - ayx
 rules:
 - MATCH,PROXIES
