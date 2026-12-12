@@ -5,36 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - ayx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - ayx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 156.245.232.239
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - ayx
   type: vless
   server: 91.199.84.134
   port: 443
@@ -43,7 +13,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: speedtest.net
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - ayx
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - ayx
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - ayx
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -56,50 +33,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - ayx
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - ayx
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - ayx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: www.pubgmobile.com
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - ayx
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
     headers:
       Host: ''
 proxy-groups:
@@ -110,11 +43,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 - ayx
   - 🇭🇰 中国香港 (Hong Kong) 02 - ayx
   - 🇭🇰 中国香港 (Hong Kong) 03 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 04 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 05 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 06 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 07 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 08 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -123,10 +51,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 - ayx
   - 🇭🇰 中国香港 (Hong Kong) 02 - ayx
   - 🇭🇰 中国香港 (Hong Kong) 03 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 04 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 05 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 06 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 07 - ayx
-  - 🇭🇰 中国香港 (Hong Kong) 08 - ayx
 rules:
 - MATCH,PROXIES
