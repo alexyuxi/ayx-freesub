@@ -6,19 +6,24 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - ayx
   type: vless
+  server: 95.216.27.15
+  port: 2054
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: 🇫🇮 FI 02 - ayx
+  type: vless
   server: 65.109.182.74
   port: 8585
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇫🇮 FI 02 - ayx
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
 - name: 🇫🇮 FI 03 - ayx
   type: vless
   server: 65.109.182.74
@@ -28,6 +33,21 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 04 - ayx
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 05 - ayx
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 06 - ayx
   type: vless
   server: 95.216.27.15
   port: 2054
@@ -39,7 +59,7 @@ proxies:
     public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 FI 05 - ayx
+- name: 🇫🇮 FI 07 - ayx
   type: vless
   server: 65.109.182.74
   port: 8585
@@ -47,6 +67,36 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇫🇮 FI 08 - ayx
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 09 - ayx
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 10 - ayx
+  type: vless
+  server: walletcentral.newbuzideas.org
+  port: 443
+  uuid: 3245bd1b-dad2-4148-9a23-faa461089239
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: walletcentral.newbuzideas.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: walletcentral.newbuzideas.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +107,11 @@ proxy-groups:
   - 🇫🇮 FI 03 - ayx
   - 🇫🇮 FI 04 - ayx
   - 🇫🇮 FI 05 - ayx
+  - 🇫🇮 FI 06 - ayx
+  - 🇫🇮 FI 07 - ayx
+  - 🇫🇮 FI 08 - ayx
+  - 🇫🇮 FI 09 - ayx
+  - 🇫🇮 FI 10 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -67,5 +122,10 @@ proxy-groups:
   - 🇫🇮 FI 03 - ayx
   - 🇫🇮 FI 04 - ayx
   - 🇫🇮 FI 05 - ayx
+  - 🇫🇮 FI 06 - ayx
+  - 🇫🇮 FI 07 - ayx
+  - 🇫🇮 FI 08 - ayx
+  - 🇫🇮 FI 09 - ayx
+  - 🇫🇮 FI 10 - ayx
 rules:
 - MATCH,PROXIES

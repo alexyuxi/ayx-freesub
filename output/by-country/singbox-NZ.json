@@ -6,16 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - ayx",
-        "🇧🇩 BD 02 - ayx"
+        "🇳🇿 NZ 01 - ayx",
+        "🇳🇿 NZ 02 - ayx",
+        "🇳🇿 NZ 03 - ayx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - ayx",
-        "🇧🇩 BD 02 - ayx"
+        "🇳🇿 NZ 01 - ayx",
+        "🇳🇿 NZ 02 - ayx",
+        "🇳🇿 NZ 03 - ayx"
       ],
       "url": "https://www.google.com/generate_204"
     },

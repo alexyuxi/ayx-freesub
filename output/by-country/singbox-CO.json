@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - ayx"
+        "🇨🇴 CO 01 - ayx",
+        "🇨🇴 CO 02 - ayx",
+        "🇨🇴 CO 03 - ayx",
+        "🇨🇴 CO 04 - ayx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - ayx"
+        "🇨🇴 CO 01 - ayx",
+        "🇨🇴 CO 02 - ayx",
+        "🇨🇴 CO 03 - ayx",
+        "🇨🇴 CO 04 - ayx"
       ],
       "url": "https://www.google.com/generate_204"
     },
