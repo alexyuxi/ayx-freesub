@@ -4,26 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - ayx
-  type: vless
-  server: 92.42.203.251
-  port: 8443
-  uuid: ad34b325-9796-4b0b-a32e-bec50534b9b5
+- name: 🇷🇸 RS 01 - ayx
+  type: vmess
+  server: 87.86.210.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: irsil4.wannexo.ir
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - ayx
+  - 🇷🇸 RS 01 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - ayx
+  - 🇷🇸 RS 01 - ayx
 rules:
 - MATCH,PROXIES
