@@ -5,19 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - ayx
-  type: vmess
-  server: 82.152.192.21
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.21
 - name: 🇧🇪 BE 02 - ayx
   type: vmess
-  server: 188.191.111.18
+  server: 82.152.192.79
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,11 +21,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 188.191.111.18
+  servername: None
 - name: 🇧🇪 BE 03 - ayx
   type: vmess
-  server: 82.152.192.64
-  port: 11371
+  server: 188.191.111.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -47,10 +43,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.50
+  servername: ''
 - name: 🇧🇪 BE 05 - ayx
   type: vmess
-  server: 82.152.192.161
+  server: 82.152.192.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,10 +54,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.161
+  servername: 82.152.192.233
 - name: 🇧🇪 BE 06 - ayx
   type: vmess
-  server: 82.152.192.77
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇪 BE 07 - ayx
+  type: vmess
+  server: 82.152.192.21
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,18 +76,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.77
-- name: 🇧🇪 BE 07 - ayx
-  type: vmess
-  server: 82.152.192.31
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: 82.152.192.21
 - name: 🇧🇪 BE 08 - ayx
   type: vmess
   server: 82.152.192.183
@@ -94,83 +90,6 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 09 - ayx
   type: vmess
-  server: 195.86.42.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇪 BE 10 - ayx
-  type: vmess
-  server: 82.152.192.92
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 11 - ayx
-  type: vmess
-  server: 188.191.111.36
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 12 - ayx
-  type: vmess
-  server: 82.152.192.183
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.183
-- name: 🇧🇪 BE 13 - ayx
-  type: vmess
-  server: 82.152.192.43
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.43
-- name: 🇧🇪 BE 14 - ayx
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 15 - ayx
-  type: vmess
-  server: 82.152.192.50
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.50
-- name: 🇧🇪 BE 16 - ayx
-  type: vmess
   server: 82.152.192.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -179,165 +98,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.233
-- name: 🇧🇪 BE 17 - ayx
-  type: vmess
-  server: 82.152.192.92
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.92
-- name: 🇧🇪 BE 18 - ayx
+  servername: ''
+- name: 🇧🇪 BE 10 - ayx
   type: ss
-  server: 188.191.111.39
+  server: 188.191.111.19
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇪 BE 19 - ayx
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 20 - ayx
-  type: vmess
-  server: 82.152.192.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.110
-- name: 🇧🇪 BE 21 - ayx
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 22 - ayx
-  type: vmess
-  server: 82.152.192.43
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 23 - ayx
-  type: vmess
-  server: 82.152.192.50
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 24 - ayx
-  type: vmess
-  server: 82.152.192.64
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.64
-- name: 🇧🇪 BE 25 - ayx
-  type: vmess
-  server: 82.152.192.167
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.167
-- name: 🇧🇪 BE 26 - ayx
-  type: vmess
-  server: 188.191.111.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 188.191.111.6
-- name: 🇧🇪 BE 27 - ayx
-  type: vmess
-  server: 82.152.192.50
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.50
-- name: 🇧🇪 BE 28 - ayx
-  type: vmess
-  server: 82.152.192.167
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 29 - ayx
-  type: vmess
-  server: 82.152.192.167
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.167
-- name: 🇧🇪 BE 30 - ayx
-  type: vmess
-  server: 82.152.192.43
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.43
-- name: 🇧🇪 BE 31 - ayx
-  type: vmess
-  server: 188.191.111.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 32 - ayx
+- name: 🇧🇪 BE 11 - ayx
   type: vmess
   server: 82.152.192.201
   port: 1270
@@ -347,8 +116,52 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.201
-- name: 🇧🇪 BE 33 - ayx
+  servername: ''
+- name: 🇧🇪 BE 12 - ayx
+  type: vmess
+  server: 82.152.192.50
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.50
+- name: 🇧🇪 BE 13 - ayx
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 14 - ayx
+  type: vmess
+  server: 82.152.192.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 15 - ayx
+  type: vmess
+  server: 188.191.111.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 16 - ayx
   type: vmess
   server: 82.152.192.118
   port: 1270
@@ -359,9 +172,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.118
-- name: 🇧🇪 BE 34 - ayx
+- name: 🇧🇪 BE 17 - ayx
   type: vmess
-  server: 188.191.111.46
+  server: 82.152.192.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -369,19 +182,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 188.191.111.46
-- name: 🇧🇪 BE 35 - ayx
-  type: vmess
-  server: 82.152.192.21
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 36 - ayx
+  servername: None
+- name: 🇧🇪 BE 18 - ayx
   type: vmess
   server: 82.152.192.161
   port: 1270
@@ -391,7 +193,168 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 19 - ayx
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.161
+- name: 🇧🇪 BE 20 - ayx
+  type: vmess
+  server: 82.152.192.108
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.108
+- name: 🇧🇪 BE 21 - ayx
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 22 - ayx
+  type: ss
+  server: 188.191.111.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 23 - ayx
+  type: vmess
+  server: 82.152.192.108
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.108
+- name: 🇧🇪 BE 24 - ayx
+  type: vmess
+  server: 188.191.111.36
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 25 - ayx
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.64
+- name: 🇧🇪 BE 26 - ayx
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 27 - ayx
+  type: vmess
+  server: 188.191.111.48
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 28 - ayx
+  type: vmess
+  server: 188.191.111.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: None
+- name: 🇧🇪 BE 29 - ayx
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 30 - ayx
+  type: vmess
+  server: 82.152.192.201
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 31 - ayx
+  type: vmess
+  server: 82.152.192.43
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 32 - ayx
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 33 - ayx
+  type: vmess
+  server: 82.152.192.191
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -430,9 +393,6 @@ proxy-groups:
   - 🇧🇪 BE 31 - ayx
   - 🇧🇪 BE 32 - ayx
   - 🇧🇪 BE 33 - ayx
-  - 🇧🇪 BE 34 - ayx
-  - 🇧🇪 BE 35 - ayx
-  - 🇧🇪 BE 36 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -471,8 +431,5 @@ proxy-groups:
   - 🇧🇪 BE 31 - ayx
   - 🇧🇪 BE 32 - ayx
   - 🇧🇪 BE 33 - ayx
-  - 🇧🇪 BE 34 - ayx
-  - 🇧🇪 BE 35 - ayx
-  - 🇧🇪 BE 36 - ayx
 rules:
 - MATCH,PROXIES
