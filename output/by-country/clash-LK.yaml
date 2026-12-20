@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 03 - ayx
   type: vless
-  server: 104.16.148.244
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -62,17 +62,32 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 06 - ayx
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: 🇱🇰 LK 07 - ayx
+  type: vless
+  server: 104.16.6.70
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 08 - ayx
   type: vless
   server: 104.16.148.244
   port: 8080
@@ -85,17 +100,6 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 08 - ayx
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇱🇰 LK 09 - ayx
   type: vless
   server: 104.24.196.20
@@ -109,6 +113,43 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 LK 10 - ayx
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 11 - ayx
+  type: vless
+  server: 104.26.12.31
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 12 - ayx
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,6 +164,9 @@ proxy-groups:
   - 🇱🇰 LK 07 - ayx
   - 🇱🇰 LK 08 - ayx
   - 🇱🇰 LK 09 - ayx
+  - 🇱🇰 LK 10 - ayx
+  - 🇱🇰 LK 11 - ayx
+  - 🇱🇰 LK 12 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -137,5 +181,8 @@ proxy-groups:
   - 🇱🇰 LK 07 - ayx
   - 🇱🇰 LK 08 - ayx
   - 🇱🇰 LK 09 - ayx
+  - 🇱🇰 LK 10 - ayx
+  - 🇱🇰 LK 11 - ayx
+  - 🇱🇰 LK 12 - ayx
 rules:
 - MATCH,PROXIES
