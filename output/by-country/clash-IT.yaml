@@ -5,34 +5,79 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - ayx
-  type: ss
-  server: 57.131.27.21
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇹 意大利 (Italy) 02 - ayx
+  type: vmess
+  server: 185.164.175.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.89
+- name: 🇮🇹 意大利 (Italy) 03 - ayx
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 04 - ayx
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 05 - ayx
+  type: vmess
+  server: 149.22.91.238
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 06 - ayx
   type: ss
-  server: 202.50.253.18
+  server: 202.50.253.9
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 03 - ayx
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 07 - ayx
+  type: vmess
+  server: 202.50.253.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇮🇹 意大利 (Italy) 04 - ayx
-  type: ss
-  server: 202.50.253.101
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 05 - ayx
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 08 - ayx
   type: vmess
   server: 185.164.175.89
   port: 1270
@@ -43,85 +88,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 06 - ayx
-  type: ss
-  server: 202.50.253.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 07 - ayx
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 08 - ayx
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇮🇹 意大利 (Italy) 09 - ayx
   type: vmess
-  server: 81.22.36.8
-  port: 1270
+  server: 202.50.253.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 202.50.253.69
 - name: 🇮🇹 意大利 (Italy) 10 - ayx
   type: vmess
-  server: leviko-it7543.shopingggg.ir
+  server: 185.164.175.62
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 11 - ayx
-  type: ss
-  server: 202.50.253.54
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 12 - ayx
-  type: vmess
-  server: 185.164.175.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.114
-- name: 🇮🇹 意大利 (Italy) 13 - ayx
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 14 - ayx
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 15 - ayx
-  type: vmess
-  server: 202.50.253.132
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -129,49 +110,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 16 - ayx
-  type: vmess
-  server: leviko-it7543.shopingggg.ir
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 17 - ayx
-  type: vmess
-  server: 202.50.253.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 18 - ayx
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 19 - ayx
+- name: 🇮🇹 意大利 (Italy) 11 - ayx
   type: ss
-  server: 202.50.253.27
-  port: 2999
+  server: 57.131.27.21
+  port: 8388
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: itzvpn@321
   udp: true
-- name: 🇮🇹 意大利 (Italy) 20 - ayx
+- name: 🇮🇹 意大利 (Italy) 12 - ayx
   type: vmess
-  server: 185.164.175.114
+  server: 185.164.175.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -179,8 +127,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.164.175.114
-- name: 🇮🇹 意大利 (Italy) 21 - ayx
+  servername: 185.164.175.42
+- name: 🇮🇹 意大利 (Italy) 13 - ayx
   type: vmess
   server: 202.50.253.15
   port: 11371
@@ -190,97 +138,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 22 - ayx
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 23 - ayx
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 24 - ayx
+  servername: 202.50.253.15
+- name: 🇮🇹 意大利 (Italy) 14 - ayx
   type: vmess
-  server: 81.22.36.6
-  port: 11371
+  server: 185.164.175.144
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 25 - ayx
-  type: ss
-  server: 202.50.253.137
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 26 - ayx
-  type: vmess
-  server: 185.164.175.133
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.133
-- name: 🇮🇹 意大利 (Italy) 27 - ayx
-  type: ss
-  server: 202.50.253.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 28 - ayx
-  type: vmess
-  server: 185.164.175.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 29 - ayx
-  type: ss
-  server: 202.50.253.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 30 - ayx
-  type: ss
-  server: 81.22.36.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 31 - ayx
-  type: ss
-  server: 202.50.253.36
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 32 - ayx
-  type: ss
-  server: 202.50.253.45
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 33 - ayx
+  servername: 185.164.175.144
+- name: 🇮🇹 意大利 (Italy) 15 - ayx
   type: vmess
   server: 185.164.175.26
   port: 1270
@@ -291,9 +161,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 34 - ayx
+- name: 🇮🇹 意大利 (Italy) 16 - ayx
   type: vmess
-  server: 185.164.175.78
+  server: 185.164.175.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -301,10 +171,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 35 - ayx
+  servername: 185.164.175.33
+- name: 🇮🇹 意大利 (Italy) 17 - ayx
   type: vmess
-  server: 81.22.36.8
+  server: 202.50.253.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 18 - ayx
+  type: vmess
+  server: leviko-it7543.shopingggg.ir
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -313,7 +194,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 36 - ayx
+- name: 🇮🇹 意大利 (Italy) 19 - ayx
   type: vmess
   server: 185.164.175.114
   port: 11371
@@ -324,9 +205,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 185.164.175.114
-- name: 🇮🇹 意大利 (Italy) 37 - ayx
+- name: 🇮🇹 意大利 (Italy) 20 - ayx
   type: vmess
-  server: 185.164.175.133
+  server: 202.50.253.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -335,16 +216,41 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 38 - ayx
+- name: 🇮🇹 意大利 (Italy) 21 - ayx
   type: ss
-  server: 202.50.253.144
+  server: 202.50.253.36
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 39 - ayx
+- name: 🇮🇹 意大利 (Italy) 22 - ayx
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 23 - ayx
   type: vmess
-  server: 81.22.36.8
+  server: 202.50.253.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.42
+- name: 🇮🇹 意大利 (Italy) 24 - ayx
+  type: ss
+  server: 202.50.253.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 25 - ayx
+  type: vmess
+  server: leviko-it7543.shopingggg.ir
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -353,7 +259,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 40 - ayx
+- name: 🇮🇹 意大利 (Italy) 26 - ayx
   type: vmess
   server: 185.164.175.62
   port: 1270
@@ -364,7 +270,245 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇹 意大利 (Italy) 27 - ayx
+  type: ss
+  server: 202.50.253.27
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 28 - ayx
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 29 - ayx
+  type: vmess
+  server: 185.164.175.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.6
+- name: 🇮🇹 意大利 (Italy) 30 - ayx
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 31 - ayx
+  type: vmess
+  server: 185.164.175.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 32 - ayx
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 33 - ayx
+  type: ss
+  server: 202.50.253.54
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 34 - ayx
+  type: vmess
+  server: 202.50.253.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 35 - ayx
+  type: ss
+  server: 202.50.253.101
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 36 - ayx
+  type: vmess
+  server: 202.50.253.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.6
+- name: 🇮🇹 意大利 (Italy) 37 - ayx
+  type: ss
+  server: 81.22.36.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 38 - ayx
+  type: vmess
+  server: 185.164.175.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.69
+- name: 🇮🇹 意大利 (Italy) 39 - ayx
+  type: vmess
+  server: 185.164.175.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.26
+- name: 🇮🇹 意大利 (Italy) 40 - ayx
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 (Italy) 41 - ayx
+  type: vmess
+  server: 185.164.175.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.62
+- name: 🇮🇹 意大利 (Italy) 42 - ayx
+  type: vmess
+  server: 185.164.175.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.51
+- name: 🇮🇹 意大利 (Italy) 43 - ayx
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.69
+- name: 🇮🇹 意大利 (Italy) 44 - ayx
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 45 - ayx
+  type: ss
+  server: 202.50.253.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 46 - ayx
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.69
+- name: 🇮🇹 意大利 (Italy) 47 - ayx
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 48 - ayx
+  type: vmess
+  server: 185.164.175.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 49 - ayx
+  type: vmess
+  server: 185.164.175.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 50 - ayx
+  type: vmess
+  server: 185.164.175.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 51 - ayx
+  type: ss
+  server: 202.50.253.18
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 52 - ayx
+  type: ss
+  server: 202.50.253.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 53 - ayx
   type: vmess
   server: 185.164.175.153
   port: 1270
@@ -375,35 +519,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 185.164.175.153
-- name: 🇮🇹 意大利 (Italy) 42 - ayx
-  type: vmess
-  server: 202.50.253.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.141
-- name: 🇮🇹 意大利 (Italy) 43 - ayx
-  type: ss
-  server: 202.50.253.9
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 44 - ayx
-  type: vmess
-  server: 202.50.253.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -453,6 +568,15 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 42 - ayx
   - 🇮🇹 意大利 (Italy) 43 - ayx
   - 🇮🇹 意大利 (Italy) 44 - ayx
+  - 🇮🇹 意大利 (Italy) 45 - ayx
+  - 🇮🇹 意大利 (Italy) 46 - ayx
+  - 🇮🇹 意大利 (Italy) 47 - ayx
+  - 🇮🇹 意大利 (Italy) 48 - ayx
+  - 🇮🇹 意大利 (Italy) 49 - ayx
+  - 🇮🇹 意大利 (Italy) 50 - ayx
+  - 🇮🇹 意大利 (Italy) 51 - ayx
+  - 🇮🇹 意大利 (Italy) 52 - ayx
+  - 🇮🇹 意大利 (Italy) 53 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -502,5 +626,14 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 42 - ayx
   - 🇮🇹 意大利 (Italy) 43 - ayx
   - 🇮🇹 意大利 (Italy) 44 - ayx
+  - 🇮🇹 意大利 (Italy) 45 - ayx
+  - 🇮🇹 意大利 (Italy) 46 - ayx
+  - 🇮🇹 意大利 (Italy) 47 - ayx
+  - 🇮🇹 意大利 (Italy) 48 - ayx
+  - 🇮🇹 意大利 (Italy) 49 - ayx
+  - 🇮🇹 意大利 (Italy) 50 - ayx
+  - 🇮🇹 意大利 (Italy) 51 - ayx
+  - 🇮🇹 意大利 (Italy) 52 - ayx
+  - 🇮🇹 意大利 (Italy) 53 - ayx
 rules:
 - MATCH,PROXIES

@@ -22,48 +22,19 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - ayx
   type: vmess
-  server: 172.67.187.145
-  port: 443
+  server: 188.114.97.6
+  port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /ws?ed
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - ayx
-  type: vless
-  server: 172.67.156.147
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 04 - ayx
-  type: vless
-  server: lay-prairie-corporation-lines.trycloudflare.com
-  port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /AXiiovrXQp
-    headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -71,8 +42,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - ayx
   - 🌐 其他地区 (Other) 02 - ayx
-  - 🌐 其他地区 (Other) 03 - ayx
-  - 🌐 其他地区 (Other) 04 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,7 +49,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - ayx
   - 🌐 其他地区 (Other) 02 - ayx
-  - 🌐 其他地区 (Other) 03 - ayx
-  - 🌐 其他地区 (Other) 04 - ayx
 rules:
 - MATCH,PROXIES
