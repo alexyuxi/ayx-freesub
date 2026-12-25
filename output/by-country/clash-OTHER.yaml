@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - ayx
   type: vless
-  server: 104.18.93.7
+  server: 172.64.150.17
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,7 +20,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - ayx
   type: vless
-  server: www.garmin.com
+  server: 104.18.125.141
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -34,21 +34,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 03 - ayx
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 04 - ayx
-  type: vless
-  server: 104.17.157.168
+  server: 172.67.67.89
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -60,9 +46,23 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 04 - ayx
+  type: vless
+  server: 104.17.145.43
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uk.safebridge.ir
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: uk.safebridge.ir
 - name: 🌐 其他地区 (Other) 05 - ayx
   type: vless
-  server: 104.21.0.1
+  server: 172.67.156.147
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -71,37 +71,9 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 06 - ayx
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 07 - ayx
-  type: vless
-  server: 104.18.45.170
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -112,8 +84,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - ayx
   - 🌐 其他地区 (Other) 04 - ayx
   - 🌐 其他地区 (Other) 05 - ayx
-  - 🌐 其他地区 (Other) 06 - ayx
-  - 🌐 其他地区 (Other) 07 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -124,7 +94,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - ayx
   - 🌐 其他地区 (Other) 04 - ayx
   - 🌐 其他地区 (Other) 05 - ayx
-  - 🌐 其他地区 (Other) 06 - ayx
-  - 🌐 其他地区 (Other) 07 - ayx
 rules:
 - MATCH,PROXIES
