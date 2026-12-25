@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - ayx
   type: vless
-  server: cu.877774.xyz
+  server: 104.18.94.107
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -19,32 +19,51 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - ayx
-  type: vless
-  server: eu02.123450908.xyz
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🌐 其他地区 (Other) 03 - ayx
-  type: vless
-  server: 188.114.96.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: vmess
+  server: 104.19.250.20
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 03 - ayx
+  type: vless
+  server: 172.66.40.229
+  port: 2096
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: 🌐 其他地区 (Other) 04 - ayx
+  type: vmess
+  server: 104.18.19.2
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +72,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - ayx
   - 🌐 其他地区 (Other) 02 - ayx
   - 🌐 其他地区 (Other) 03 - ayx
+  - 🌐 其他地区 (Other) 04 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,5 +81,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - ayx
   - 🌐 其他地区 (Other) 02 - ayx
   - 🌐 其他地区 (Other) 03 - ayx
+  - 🌐 其他地区 (Other) 04 - ayx
 rules:
 - MATCH,PROXIES
