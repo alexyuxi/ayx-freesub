@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - ayx"
+        "🇭🇷 HR 01 - ayx",
+        "🇭🇷 HR 02 - ayx",
+        "🇭🇷 HR 03 - ayx",
+        "🇭🇷 HR 04 - ayx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - ayx"
+        "🇭🇷 HR 01 - ayx",
+        "🇭🇷 HR 02 - ayx",
+        "🇭🇷 HR 03 - ayx",
+        "🇭🇷 HR 04 - ayx"
       ],
       "url": "https://www.google.com/generate_204"
     },
