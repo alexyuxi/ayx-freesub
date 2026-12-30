@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.17
+  servername: None
 - name: 🇪🇬 EG 03 - ayx
   type: vmess
   server: 87.83.235.15
@@ -35,7 +35,7 @@ proxies:
   servername: None
 - name: 🇪🇬 EG 04 - ayx
   type: vmess
-  server: 87.83.235.17
+  server: 87.83.235.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,7 +46,7 @@ proxies:
   servername: ''
 - name: 🇪🇬 EG 05 - ayx
   type: vmess
-  server: 87.83.235.8
+  server: 87.83.235.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -57,17 +57,6 @@ proxies:
   servername: ''
 - name: 🇪🇬 EG 06 - ayx
   type: vmess
-  server: 87.83.235.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇬 EG 07 - ayx
-  type: vmess
   server: 87.83.235.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -76,7 +65,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 87.83.235.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -88,7 +77,6 @@ proxy-groups:
   - 🇪🇬 EG 04 - ayx
   - 🇪🇬 EG 05 - ayx
   - 🇪🇬 EG 06 - ayx
-  - 🇪🇬 EG 07 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -100,6 +88,5 @@ proxy-groups:
   - 🇪🇬 EG 04 - ayx
   - 🇪🇬 EG 05 - ayx
   - 🇪🇬 EG 06 - ayx
-  - 🇪🇬 EG 07 - ayx
 rules:
 - MATCH,PROXIES
