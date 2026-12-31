@@ -6,29 +6,7 @@ log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - ayx
   type: vmess
-  server: 140.238.2.81
-  port: 39892
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-    headers:
-      Host: www.bing.com
-- name: 🇰🇷 韩国 (South Korea) 02 - ayx
-  type: ss
-  server: 141.164.54.56
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 03 - ayx
-  type: vmess
-  server: 64.176.226.66
+  server: 158.247.233.85
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,8 +14,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 04 - ayx
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 02 - ayx
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 141.164.54.56
+- name: 🇰🇷 韩国 (South Korea) 03 - ayx
   type: vmess
   server: 141.164.37.134
   port: 1270
@@ -47,8 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 05 - ayx
+  servername: 141.164.37.134
+- name: 🇰🇷 韩国 (South Korea) 04 - ayx
   type: vmess
   server: 158.247.218.240
   port: 1270
@@ -59,19 +48,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 06 - ayx
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+- name: 🇰🇷 韩国 (South Korea) 05 - ayx
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  servername: 158.247.233.85
+- name: 🇰🇷 韩国 (South Korea) 06 - ayx
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇰🇷 韩国 (South Korea) 07 - ayx
   type: vless
   server: 152.69.226.63
@@ -87,7 +85,7 @@ proxies:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 08 - ayx
   type: vmess
-  server: 158.247.239.153
+  server: 64.176.226.66
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -98,7 +96,7 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 09 - ayx
   type: vmess
-  server: 158.247.239.153
+  server: 141.164.34.105
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -106,39 +104,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.34.105
 - name: 🇰🇷 韩国 (South Korea) 10 - ayx
-  type: vmess
-  server: 64.176.226.66
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 11 - ayx
-  type: vmess
-  server: 141.164.54.56
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 12 - ayx
   type: ss
-  server: 158.247.239.153
+  server: 141.164.37.134
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇰🇷 韩国 (South Korea) 11 - ayx
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 12 - ayx
+  type: vmess
+  server: 158.247.233.85
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 13 - ayx
   type: vmess
-  server: 141.164.34.105
+  server: 158.247.239.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -149,7 +149,7 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 14 - ayx
   type: vmess
-  server: 141.164.54.56
+  server: 158.247.239.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -157,11 +157,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 158.247.239.153
 - name: 🇰🇷 韩国 (South Korea) 15 - ayx
   type: vmess
-  server: 64.176.226.66
-  port: 1270
+  server: 141.164.54.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -172,7 +172,7 @@ proxies:
 - name: 🇰🇷 韩国 (South Korea) 16 - ayx
   type: vmess
   server: 158.247.233.85
-  port: 1270
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -181,8 +181,21 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 17 - ayx
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 18 - ayx
   type: vmess
-  server: 158.247.239.153
+  server: 64.176.226.66
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -190,8 +203,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.247.239.153
-- name: 🇰🇷 韩国 (South Korea) 18 - ayx
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 19 - ayx
   type: vmess
   server: 158.247.218.240
   port: 1270
@@ -202,31 +215,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇰🇷 韩国 (South Korea) 19 - ayx
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 20 - ayx
   type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.247.233.85
-- name: 🇰🇷 韩国 (South Korea) 21 - ayx
-  type: vmess
-  server: 158.247.225.206
+  server: 141.164.34.105
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -234,8 +225,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 22 - ayx
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 21 - ayx
   type: vmess
   server: 141.164.54.56
   port: 11371
@@ -246,7 +237,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 23 - ayx
+- name: 🇰🇷 韩国 (South Korea) 22 - ayx
   type: vmess
   server: 141.164.37.134
   port: 1270
@@ -256,30 +247,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 141.164.37.134
-- name: 🇰🇷 韩国 (South Korea) 24 - ayx
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 25 - ayx
-  type: vmess
-  server: 158.247.218.240
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 26 - ayx
+- name: 🇰🇷 韩国 (South Korea) 23 - ayx
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -292,29 +261,14 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 27 - ayx
-  type: vmess
+- name: 🇰🇷 韩国 (South Korea) 24 - ayx
+  type: ss
   server: 158.247.239.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 28 - ayx
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 29 - ayx
+- name: 🇰🇷 韩国 (South Korea) 25 - ayx
   type: vmess
   server: 158.247.233.85
   port: 1270
@@ -325,30 +279,68 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 158.247.233.85
-- name: 🇰🇷 韩国 (South Korea) 30 - ayx
+- name: 🇰🇷 韩国 (South Korea) 26 - ayx
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 158.247.218.240
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 141.164.54.56
-- name: 🇰🇷 韩国 (South Korea) 31 - ayx
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 27 - ayx
+  type: ss
+  server: 158.247.239.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 28 - ayx
+  type: ss
+  server: 141.164.54.56
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 29 - ayx
+  type: vmess
+  server: 141.164.54.56
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 30 - ayx
+  type: vmess
+  server: 140.238.2.81
+  port: 39892
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
     headers:
-      Host: 152.69.226.63
+      Host: www.bing.com
+- name: 🇰🇷 韩国 (South Korea) 31 - ayx
+  type: vmess
+  server: 141.164.54.56
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 32 - ayx
   type: vmess
   server: 158.247.218.240
@@ -362,6 +354,39 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 33 - ayx
   type: vmess
+  server: 64.176.226.66
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 34 - ayx
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 35 - ayx
+  type: vmess
+  server: 158.247.239.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 36 - ayx
+  type: vmess
   server: 158.247.233.85
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -371,14 +396,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 34 - ayx
-  type: ss
-  server: 141.164.37.134
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 37 - ayx
+  type: vmess
+  server: 158.247.239.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇰🇷 韩国 (South Korea) 35 - ayx
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 38 - ayx
   type: vmess
   server: 140.238.2.81
   port: 39892
@@ -393,35 +422,6 @@ proxies:
     path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
     headers:
       Host: None
-- name: 🇰🇷 韩国 (South Korea) 36 - ayx
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 141.164.34.105
-- name: 🇰🇷 韩国 (South Korea) 37 - ayx
-  type: vmess
-  server: 158.247.233.85
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 38 - ayx
-  type: ss
-  server: 158.247.239.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
