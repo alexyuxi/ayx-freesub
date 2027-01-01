@@ -6,16 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 (家宽) - ayx",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - ayx"
+        "🇫🇷 法国 (France) 01 (家宽) - ayx",
+        "🇱🇺 LU 02 (家宽) - ayx",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - ayx"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 (家宽) - ayx",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - ayx"
+        "🇫🇷 法国 (France) 01 (家宽) - ayx",
+        "🇱🇺 LU 02 (家宽) - ayx",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - ayx"
       ],
       "url": "https://www.google.com/generate_204"
     },
