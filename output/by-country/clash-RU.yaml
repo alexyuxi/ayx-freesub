@@ -27,27 +27,6 @@ proxies:
       Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 03 - ayx
   type: vless
-  server: 201.24.113.15
-  port: 7443
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rockdash113.argonaft2.online
-  network: ws
-  ws-opts:
-    path: /api
-    headers:
-      Host: rockdash113.argonaft2.online
-- name: 🇷🇺 俄罗斯 (Russia) 04 - ayx
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - ayx
-  type: vless
   server: 91.215.42.128
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -60,7 +39,7 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 06 - ayx
+- name: 🇷🇺 俄罗斯 (Russia) 04 - ayx
   type: vless
   server: 95.129.236.176
   port: 443
@@ -74,7 +53,14 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 07 - ayx
+- name: 🇷🇺 俄罗斯 (Russia) 05 - ayx
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 06 - ayx
   type: ss
   server: 136.176.124.9
   port: 19999
@@ -92,7 +78,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - ayx
   - 🇷🇺 俄罗斯 (Russia) 05 - ayx
   - 🇷🇺 俄罗斯 (Russia) 06 - ayx
-  - 🇷🇺 俄罗斯 (Russia) 07 - ayx
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,6 +89,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - ayx
   - 🇷🇺 俄罗斯 (Russia) 05 - ayx
   - 🇷🇺 俄罗斯 (Russia) 06 - ayx
-  - 🇷🇺 俄罗斯 (Russia) 07 - ayx
 rules:
 - MATCH,PROXIES
